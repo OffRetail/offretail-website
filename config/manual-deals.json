@@ -60,6 +60,69 @@
       "note": "Checked 4 Dec",
       "url": "https://www.spacenk.com/uk/home",
       "ends": "2026-12-24T23:59:00Z"
+    },
+    {
+      "id": "amz-beauty-gift-sets",
+      "section": "beauty",
+      "name": "Beauty gift sets on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=beauty+gift+sets&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-cerave",
+      "section": "beauty",
+      "name": "CeraVe skincare on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=cerave&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-the-ordinary",
+      "section": "beauty",
+      "name": "The Ordinary skincare on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=the+ordinary&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-perfume-gift-sets",
+      "section": "fragrance",
+      "name": "Perfume gift sets on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=perfume+gift+set+for+women&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-aftershave-gift-sets",
+      "section": "fragrance",
+      "name": "Aftershave gift sets on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=aftershave+gift+set+for+men&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-adidas-trainers",
+      "section": "trainers",
+      "name": "adidas trainers on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=adidas+trainers&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-nike-trainers",
+      "section": "trainers",
+      "name": "Nike trainers on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=nike+trainers&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
     }
   ],
   "example": {
