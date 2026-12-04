@@ -1,0 +1,59 @@
+aw_deep_link,product_name,aw_product_id,merchant_product_id,merchant_image_url,description,merchant_category,search_price,merchant_name,merchant_id,category_name,category_id,aw_image_url,currency,store_price,delivery_cost,merchant_deep_link,language,last_updated,display_price,data_feed_id,brand_name,rrp_price,in_stock
+https://www.sephora.co.uk/,Hydrating glow serum 30ml,900000,P0,,"A ""quoted"" description, with commas
+and a line break",Skincare,21.60,Sephora UK,0,Skincare,0,,GBP,21.60,0,https://example.com/p,en,2026-12-02,GBP21.60,1,,36.00,1
+https://www.sephora.co.uk/,Soft matte liquid lipstick,900001,P1,,"A ""quoted"" description, with commas
+and a line break",Makeup,12.00,Sephora UK,0,Makeup,0,,GBP,12.00,0,https://example.com/p,en,2026-12-02,GBP12.00,1,,20.00,1
+https://www.sephora.co.uk/,Brow pencil duo,900002,P2,,"A ""quoted"" description, with commas
+and a line break",Makeup,14.00,Sephora UK,0,Makeup,0,,GBP,14.00,0,https://example.com/p,en,2026-12-02,GBP14.00,1,,16.00,1
+https://www.lookfantastic.com/,Bond repair hair treatment 100ml,900003,P3,,"A ""quoted"" description, with commas
+and a line break",Haircare,19.50,LOOKFANTASTIC,0,Haircare,0,,GBP,19.50,0,https://example.com/p,en,2026-12-02,GBP19.50,1,,30.00,1
+https://www.lookfantastic.com/,Vitamin C brightening moisturiser,900004,P4,,"A ""quoted"" description, with commas
+and a line break",Skincare,22.50,LOOKFANTASTIC,0,Skincare,0,,GBP,22.50,0,https://example.com/p,en,2026-12-02,GBP22.50,1,,45.00,1
+https://www.lookfantastic.com/,Overnight lip mask,900005,P5,,"A ""quoted"" description, with commas
+and a line break",Skincare,9.00,LOOKFANTASTIC,0,Skincare,0,,GBP,9.00,0,https://example.com/p,en,2026-12-02,GBP9.00,1,,15.00,0
+https://www.cultbeauty.co.uk/,Luminous skin tint 30ml,900006,P6,,"A ""quoted"" description, with commas
+and a line break",Makeup,25.20,Cult Beauty,0,Makeup,0,,GBP,25.20,0,https://example.com/p,en,2026-12-02,GBP25.20,1,,36.00,1
+https://www.cultbeauty.co.uk/,Retinal night serum,900007,P7,,"A ""quoted"" description, with commas
+and a line break",Skincare,39.00,Cult Beauty,0,Skincare,0,,GBP,39.00,0,https://example.com/p,en,2026-12-02,GBP39.00,1,,65.00,1
+https://www.spacenk.com/uk/,Cream blush trio,900008,P8,,"A ""quoted"" description, with commas
+and a line break",Makeup,28.00,Space NK,0,Makeup,0,,GBP,28.00,0,https://example.com/p,en,2026-12-02,GBP28.00,1,,40.00,1
+https://www.spacenk.com/uk/,Gentle exfoliating toner 200ml,900009,P9,,"A ""quoted"" description, with commas
+and a line break",Skincare,16.80,Space NK,0,Skincare,0,,GBP,16.80,0,https://example.com/p,en,2026-12-02,GBP16.80,1,,28.00,1
+https://www.boots.com/,Electric facial cleansing brush,900010,P10,,"A ""quoted"" description, with commas
+and a line break",Electricals,44.99,Boots,0,Electricals,0,,GBP,44.99,0,https://example.com/p,en,2026-12-02,GBP44.99,1,,89.99,1
+https://www.boots.com/,Volumising mascara,900011,P11,,"A ""quoted"" description, with commas
+and a line break",Makeup,8.50,Boots,0,Makeup,0,,GBP,8.50,0,https://example.com/p,en,2026-12-02,GBP8.50,1,,13.00,1
+https://www.theperfumeshop.com/,"Eau de parfum 100ml, warm amber",900012,P12,,"A ""quoted"" description, with commas
+and a line break",Fragrance,62.00,The Perfume Shop,0,Fragrance,0,,GBP,62.00,0,https://example.com/p,en,2026-12-02,GBP62.00,1,,98.00,1
+https://www.theperfumeshop.com/,"Eau de toilette 50ml, fresh citrus",900013,P13,,"A ""quoted"" description, with commas
+and a line break",Fragrance,38.00,The Perfume Shop,0,Fragrance,0,,GBP,38.00,0,https://example.com/p,en,2026-12-02,GBP38.00,1,,55.00,1
+https://www.escentual.com/,"Eau de parfum 50ml, floral musk",900014,P14,,"A ""quoted"" description, with commas
+and a line break",Perfume,54.00,Escentual,0,Perfume,0,,GBP,54.00,0,https://example.com/p,en,2026-12-02,GBP54.00,1,,85.00,1
+https://www.escentual.com/,Aftershave balm 75ml,900015,P15,,"A ""quoted"" description, with commas
+and a line break",Aftershave,18.00,Escentual,0,Aftershave,0,,GBP,18.00,0,https://example.com/p,en,2026-12-02,GBP18.00,1,,30.00,1
+https://www.nike.com/gb/,"Retro leather trainers, white",900016,P16,,"A ""quoted"" description, with commas
+and a line break",Footwear,67.97,Nike UK,0,Footwear,0,,GBP,67.97,0,https://example.com/p,en,2026-12-02,GBP67.97,1,,104.99,1
+https://www.nike.com/gb/,"Running trainers, black",900017,P17,,"A ""quoted"" description, with commas
+and a line break",Footwear,71.97,Nike UK,0,Footwear,0,,GBP,71.97,0,https://example.com/p,en,2026-12-02,GBP71.97,1,,119.99,1
+https://www.nike.com/gb/,Fleece pullover hoodie,900018,P18,,"A ""quoted"" description, with commas
+and a line break",Clothing,38.97,Nike UK,0,Clothing,0,,GBP,38.97,0,https://example.com/p,en,2026-12-02,GBP38.97,1,,64.99,1
+https://www.size.co.uk/,Suede low-top trainers,900019,P19,,"A ""quoted"" description, with commas
+and a line break",Footwear,55.00,size?,0,Footwear,0,,GBP,55.00,0,https://example.com/p,en,2026-12-02,GBP55.00,1,,110.00,1
+https://www.size.co.uk/,Heavyweight logo T-shirt,900020,P20,,"A ""quoted"" description, with commas
+and a line break",Clothing,21.00,size?,0,Clothing,0,,GBP,21.00,0,https://example.com/p,en,2026-12-02,GBP21.00,1,,35.00,1
+https://www.footpatrol.com/,"Trail runner, sand",900021,P21,,"A ""quoted"" description, with commas
+and a line break",Footwear,96.00,Footpatrol,0,Footwear,0,,GBP,96.00,0,https://example.com/p,en,2026-12-02,GBP96.00,1,,160.00,1
+https://www.clarks.com/en-gb,Leather desert boots,900022,P22,,"A ""quoted"" description, with commas
+and a line break",Footwear,76.00,Clarks,0,Footwear,0,,GBP,76.00,0,https://example.com/p,en,2026-12-02,GBP76.00,1,,120.00,1
+https://www.endclothing.com/gb,"Wool overshirt, charcoal",900023,P23,,"A ""quoted"" description, with commas
+and a line break",Shirts,145.00,END. Clothing,0,Shirts,0,,GBP,145.00,0,https://example.com/p,en,2026-12-02,GBP145.00,1,,290.00,1
+https://www.endclothing.com/gb,Down puffer jacket,900024,P24,,"A ""quoted"" description, with commas
+and a line break",Coats,312.00,END. Clothing,0,Coats,0,,GBP,312.00,0,https://example.com/p,en,2026-12-02,GBP312.00,1,,520.00,1
+https://www.endclothing.com/gb,Selvedge denim jeans,900025,P25,,"A ""quoted"" description, with commas
+and a line break",Jeans,98.00,END. Clothing,0,Jeans,0,,GBP,98.00,0,https://example.com/p,en,2026-12-02,GBP98.00,1,,175.00,1
+https://www.farfetch.com/uk/,Leather crossbody bag,900026,P26,,"A ""quoted"" description, with commas
+and a line break",Bags,385.00,Farfetch,0,Bags,0,,GBP,385.00,0,https://example.com/p,en,2026-12-02,GBP385.00,1,,640.00,1
+https://www.farfetch.com/uk/,Cashmere crew-neck jumper,900027,P27,,"A ""quoted"" description, with commas
+and a line break",Knitwear,210.00,Farfetch,0,Knitwear,0,,GBP,210.00,0,https://example.com/p,en,2026-12-02,GBP210.00,1,,420.00,1
+https://www.farfetch.com/uk/,Silk printed scarf,900028,P28,,"A ""quoted"" description, with commas
+and a line break",Accessories,96.00,Farfetch,0,Accessories,0,,GBP,96.00,0,https://example.com/p,en,2026-12-02,GBP96.00,1,,160.00,1
