@@ -116,7 +116,7 @@
     var list = present();
     $("sectionNav").innerHTML = list.filter(function (s) { return s.id !== "all"; }).map(function (s) {
       return '<a href="#shop" data-section="' + s.id + '" aria-current="' + (state.section === s.id) + '">' + esc(s.label) + "</a>";
-    }).join("");
+    }).join("") + '<a href="guides/">Guides</a>';
     $("tabs").innerHTML = list.map(function (s) {
       return '<button class="tab" role="tab" type="button" data-section="' + s.id + '" aria-selected="' + (state.section === s.id) + '">' + esc(s.label) + "</button>";
     }).join("");
@@ -129,7 +129,18 @@
   function renderDrops() {
     var top = state.deals.filter(function (d) { return d.price >= 15 && pct(d) > 0; })
       .sort(function (a, b) { return pct(b) - pct(a) || b.was - b.price - (a.was - a.price); }).slice(0, 5);
-    if (!top.length) { $("drops").innerHTML = '<li class="drop-empty">Today\'s biggest drops appear here once deals load.</li>'; return; }
+    if (!top.length) {
+      // No product feeds yet: show the sales that are on now instead.
+      var sales = state.deals.filter(function (d) { return d.priceText; }).slice(0, 6);
+      if (!sales.length) { $("drops").innerHTML = '<li class="drop-empty">Today\'s biggest drops appear here once deals load.</li>'; return; }
+      $("dropsTitle").textContent = "Sales on now";
+      $("drops").innerHTML = sales.map(function (d) {
+        return '<li><a class="drop sale-row" href="' + esc(safeUrl(d.url)) + '" target="_blank" rel="sponsored noopener">' + tile(d) +
+          '<span><span class="drop-shop">' + esc(d.merchant) + '</span><span class="drop-name">' + esc(d.name) + "</span></span>" +
+          '<span class="prices"><span class="now">' + esc(d.priceText) + "</span></span></a></li>";
+      }).join("");
+      return;
+    }
     $("drops").innerHTML = top.map(function (d) {
       return '<li><a class="drop" href="' + esc(safeUrl(d.url)) + '" target="_blank" rel="sponsored noopener">' + tile(d) +
         '<span><span class="drop-shop">' + esc(d.merchant) + '</span><span class="drop-name">' + esc(d.name) + "</span></span>" +
@@ -178,7 +189,7 @@
     $("grid").innerHTML = list.length ? list.slice(0, state.shown).map(card).join("") :
       '<li class="empty">Nothing matches that. Try a smaller saving or another section.</li>';
     $("more").hidden = list.length <= state.shown;
-    $("resultLine").textContent = list.length + (list.length === 1 ? " product" : " products");
+    $("resultLine").textContent = list.length + (list.length === 1 ? " deal" : " deals");
   }
   function setSection(id) {
     state.section = id; state.shown = PAGE; renderNav(); renderGrid();

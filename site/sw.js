@@ -1,5 +1,5 @@
 // Keeps the app shell available offline; deal data always tries the network first.
-var SHELL = "offretail-shell-v2";
+var SHELL = "offretail-shell-v3";
 var FILES = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "icons/icon-192.png"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(SHELL).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));

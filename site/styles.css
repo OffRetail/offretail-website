@@ -259,3 +259,22 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
   .card:hover [data-share], .card-tools [data-share]:focus-visible { opacity: 1; }
 }
 @media (max-width: 600px) { .util .long { display: none; } }
+.drop.sale-row { grid-template-columns: 26px 56px minmax(0, 1fr) auto; }
+@media (max-width: 520px) { .drop.sale-row { grid-template-columns: 20px 48px minmax(0, 1fr) auto; } }
+
+/* Guides */
+.kicker { font-size: 13px; color: var(--sub); margin: 0 0 10px; }
+.page ul { padding-left: 20px; }
+.page li { margin: 6px 0; font-size: 16px; }
+.page .btn { margin-top: 24px; color: #fff; }
+.guide-list { list-style: none; padding: 0 !important; margin: 32px 0 0; border-top: 1px solid var(--ink); }
+.guide-item { margin: 0 !important; border-bottom: 1px solid var(--line); }
+.guide-item a { display: block; padding: 20px 0; text-decoration: none; }
+.guide-item h2 { margin: 0 0 4px; font-size: 19px; }
+.guide-item p { margin: 0; color: var(--sub); font-size: 15px; }
+.guide-item a:hover h2 { text-decoration: underline; text-underline-offset: 3px; }
+
+.home-guides { border-top: 0; margin-top: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; }
+.home-guides h3 { margin: 0 0 4px; font-size: 17px; font-weight: 600; }
+.home-guides .guide-item a:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 720px) { .home-guides { grid-template-columns: 1fr; } }
