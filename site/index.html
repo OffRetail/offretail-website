@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Off Retail – genuine reductions on beauty, designer and trainers</title>
+<meta name="description" content="Genuine price cuts on beauty, fragrance, designer fashion, trainers, holidays and phone deals. Every price checked every six hours, with a 30-day price history.">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta property="og:title" content="Off Retail">
+<meta property="og:description" content="Genuine reductions on the brands you actually want. Every price checked every six hours.">
+<meta property="og:image" content="icons/icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to products</a>
+
+<div class="util" id="util">
+  <span id="sampleNote" hidden>Preview: sample products, not live deals.</span>
+  <span id="checked">Every price checked with the shop every six hours.</span>
+</div>
+
+<header class="head">
+  <div class="head-inner">
+    <a class="wordmark" href="./" aria-label="Off Retail home">Off Retail</a>
+    <nav class="sections" id="sectionNav" aria-label="Sections"></nav>
+    <div class="head-tools">
+      <button type="button" class="tool" id="searchBtn" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      </button>
+      <button type="button" class="tool" id="openSaved" aria-haspopup="dialog" aria-label="Saved items">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20Z"/></svg>
+        <span id="savedCount" class="count" hidden>0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <div class="intro-copy">
+      <h1>Genuine reductions on the brands you actually want.</h1>
+      <p>We check every price with the shop every six hours and keep a 30-day price history, so you can see a deal is real before you buy.</p>
+      <ul class="proof">
+        <li><strong>Checked every 6 hours</strong> Prices and stock come straight from each shop.</li>
+        <li><strong>30-day price history</strong> On every item, so fake "was" prices don't fool you.</li>
+        <li><strong>Never paid to rank</strong> Deals are ordered by how much you save, nothing else.</li>
+      </ul>
+    </div>
+    <aside class="drops" aria-labelledby="dropsTitle">
+      <div class="drops-head">
+        <h2 id="dropsTitle">Biggest drops today</h2>
+        <span id="dropsWhen"></span>
+      </div>
+      <ol class="drops-list" id="drops"></ol>
+    </aside>
+  </section>
+
+  <section id="shop" class="shop" aria-label="All deals">
+    <div class="shop-bar">
+      <div class="tabs" id="tabs" role="tablist" aria-label="Filter by section"></div>
+      <div class="controls">
+        <label class="search-field" id="searchField">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+          <span class="visually-hidden">Search</span>
+          <input id="q" type="search" placeholder="Search" autocomplete="off">
+        </label>
+        <label class="select">
+          <span>Saving</span>
+          <select id="min">
+            <option value="0">Any</option>
+            <option value="30">30% or more</option>
+            <option value="50">50% or more</option>
+          </select>
+        </label>
+        <label class="select">
+          <span>Sort</span>
+          <select id="sort">
+            <option value="best">Biggest saving</option>
+            <option value="new">Newest</option>
+            <option value="low">Price, low to high</option>
+            <option value="high">Price, high to low</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <p class="result-line" id="resultLine" aria-live="polite"></p>
+    <ul class="grid" id="grid"></ul>
+    <button type="button" class="more" id="more" hidden>Show more</button>
+  </section>
+
+  <section id="codes" class="block" aria-labelledby="codesTitle">
+    <div class="block-head">
+      <h2 id="codesTitle">Codes and offers</h2>
+      <p>Only codes the brands have given us, each with its end date.</p>
+    </div>
+    <ul class="codes" id="codeList"></ul>
+  </section>
+
+  <section id="calendar" class="block" aria-labelledby="calTitle">
+    <div class="block-head">
+      <h2 id="calTitle">When the sales are</h2>
+      <p>The big UK sale moments, so you know when to wait and when to buy.</p>
+    </div>
+    <ol class="cal" id="calList"></ol>
+  </section>
+
+  <section class="install" id="install" hidden>
+    <div>
+      <h2>Keep Off Retail on your home screen</h2>
+      <p id="installHow">It opens like an app, with your saved items one tap away.</p>
+    </div>
+    <button type="button" class="btn" id="installBtn">Add to home screen</button>
+  </section>
+
+  <p class="disclosure">We earn a commission when you buy through links on Off Retail. It never changes what you pay, and no brand can pay to appear higher. Prices can change after our last check; the shop's checkout price is the one that counts.</p>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <a class="wordmark" href="./">Off Retail</a>
+      <p>An independent UK deals site. Genuine reductions, checked every six hours.</p>
+    </div>
+    <nav aria-label="Sections" class="foot-col" id="footSections"><h3>Shop</h3></nav>
+    <nav aria-label="About" class="foot-col">
+      <h3>Off Retail</h3>
+      <a href="about.html">About us</a>
+      <a href="about.html#money">How we make money</a>
+      <a href="privacy.html">Privacy and cookies</a>
+      <a href="mailto:hello@offretail.co.uk">hello@offretail.co.uk</a>
+    </nav>
+  </div>
+</footer>
+
+<dialog id="savedDialog" class="drawer" aria-labelledby="savedTitle">
+  <div class="drawer-head">
+    <h2 id="savedTitle">Saved</h2>
+    <button type="button" class="tool" id="closeSaved" aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <p class="drawer-note">If anything you save drops in price, you'll see it here. Saved items stay on this device.</p>
+  <ul id="savedList" class="saved-list"></ul>
+  <div class="drawer-foot"><button type="button" class="btn ghost" id="shareSaved" hidden>Share my list</button></div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
