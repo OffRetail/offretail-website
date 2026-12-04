@@ -217,7 +217,7 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
 
 /* Footer */
 .foot { background: var(--ink); color: #fff; margin-top: 56px; padding: 48px 0 calc(40px + env(safe-area-inset-bottom)); }
-.foot-inner { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; }
+.foot-inner { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 32px; }
 .foot-brand p { color: #A8A6A2; font-size: 14px; max-width: 34ch; margin: 14px 0 0; }
 .foot-col { display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
 .foot-col h3 { font-size: 13px; color: #A8A6A2; font-weight: 400; margin: 0 0 4px; }
