@@ -89,6 +89,33 @@
       "ends": "2027-01-31T23:59:00Z"
     },
     {
+      "id": "amz-electric-toothbrush",
+      "section": "beauty",
+      "name": "Electric toothbrushes on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=electric+toothbrush&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-hair-stylers",
+      "section": "beauty",
+      "name": "Hair dryers and stylers on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=hair+dryer+styler&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-beauty-advent",
+      "section": "beauty",
+      "name": "Beauty advent calendars on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=beauty+advent+calendar&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
       "id": "amz-perfume-gift-sets",
       "section": "fragrance",
       "name": "Perfume gift sets on Amazon",
@@ -107,6 +134,60 @@
       "ends": "2027-01-31T23:59:00Z"
     },
     {
+      "id": "amz-designer-perfume",
+      "section": "fragrance",
+      "name": "Designer perfume on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=designer+perfume+women&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-mens-aftershave",
+      "section": "fragrance",
+      "name": "Designer aftershave on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=designer+aftershave+men&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-north-face",
+      "section": "fashion",
+      "name": "The North Face jackets on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=the+north+face+jacket&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-levis",
+      "section": "fashion",
+      "name": "Levi's jeans on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=levis+jeans&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-calvin-klein",
+      "section": "fashion",
+      "name": "Calvin Klein gift sets on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=calvin+klein+gift+set&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-ralph-lauren",
+      "section": "fashion",
+      "name": "Ralph Lauren on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=ralph+lauren&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
       "id": "amz-adidas-trainers",
       "section": "trainers",
       "name": "adidas trainers on Amazon",
@@ -122,6 +203,78 @@
       "merchant": "Amazon",
       "priceText": "See today's price",
       "url": "https://www.amazon.co.uk/s?k=nike+trainers&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-new-balance",
+      "section": "trainers",
+      "name": "New Balance trainers on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=new+balance+trainers&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-on-running",
+      "section": "trainers",
+      "name": "On running shoes on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=on+running+shoes&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-cabin-suitcase",
+      "section": "travel",
+      "name": "Cabin suitcases on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=cabin+suitcase&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-travel-adapter",
+      "section": "travel",
+      "name": "Travel adapters on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=travel+adapter&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-packing-cubes",
+      "section": "travel",
+      "name": "Packing cubes on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=packing+cubes&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-iphone-cases",
+      "section": "phone",
+      "name": "iPhone cases on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=iphone+case&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-magsafe",
+      "section": "phone",
+      "name": "MagSafe chargers on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=magsafe+charger&tag=offretail-21",
+      "ends": "2027-01-31T23:59:00Z"
+    },
+    {
+      "id": "amz-earbuds",
+      "section": "phone",
+      "name": "Wireless earbuds on Amazon",
+      "merchant": "Amazon",
+      "priceText": "See today's price",
+      "url": "https://www.amazon.co.uk/s?k=wireless+earbuds&tag=offretail-21",
       "ends": "2027-01-31T23:59:00Z"
     }
   ],
